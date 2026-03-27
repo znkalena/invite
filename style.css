@@ -1,0 +1,46 @@
+.card {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(45deg,lab(94.62% 2.54 -0.74),lab(67.46% -22.09 -30.88));
+}
+.card__text {
+    position: absolute;
+    top: 50%;
+    left: 50%;  
+    transform: translate(-50%,-50%);
+    text-align: center;
+    font-size: 32px;
+    color: #fff;
+    text-shadow: 4px 2px 2px hsl(0, 92%, 48%);
+    z-index: 2;
+}
+.shar {
+    position: absolute;
+    bottom: 10px;
+  
+    transform: translate(-50%,-50%);
+    width: 100px;
+    height: 100px;
+    z-index: 1;
+    
+}
+.shar1 {
+  left: 20%;
+  animation: move 5s linear infinite;
+}
+.shar2 {
+    left: 50%;
+    animation: move 7s linear  2s infinite;
+}
+.shar3 {
+    left: 80%;
+    animation: move 6s linear 4s infinite;
+}
+@keyframes move {
+    0% {
+        bottom: 0%;
+    }
+    100% {
+        bottom: 100%;
+    }
+}
